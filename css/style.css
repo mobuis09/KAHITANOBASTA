@@ -1,0 +1,138 @@
+*{
+
+    font-family: Arial, sans-serif;
+}
+
+.headers{
+
+    background-image: url("../images/headeryata.jpg");
+    background-position: center;
+    height: 500px;
+}
+
+
+
+.nav{
+
+    color: white;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 5px;
+    gap: 5px;
+    justify-content: space-between;
+    
+}
+
+.logo{
+
+    height: 30px;
+    position: relative;
+    left: 60px;
+    top: 15px;
+}
+
+
+.navflex{
+    
+    right:100px;
+    top: 10px;
+    text-align: center;
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+
+}
+
+.btn{
+  
+   color: white;
+    text-align: center;
+    right: 55px;
+    top: 12px;
+    position: relative;
+    background: #ff6a5b;
+    padding: 16px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.header-text{
+
+    left: 810px;
+    position: relative;
+    text-align: center;
+    margin-top: 200px;
+}
+
+.ourworks{
+
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.portfolio{
+
+    margin-bottom: 50px;
+}
+
+.headerwhitebody{
+
+    padding-top: 70px;
+    text-align: center;
+    color: black;
+    font-size: 45px;
+
+}
+
+.subwhite{
+
+    text-align: center;
+    color: darkgrey;
+    padding-bottom: 50px;
+}
+
+.grid-images{
+     
+    justify-items:center;
+    justify-content: center;
+    display:grid;
+    grid-template-columns: auto auto auto;
+    gap:30px;
+    margin-bottom: 50px;
+
+}
+
+.image{
+
+    width: 100%;
+    height: 600px;
+}
+
+.footerblack{
+
+    color: white;
+    background-color: black;
+}
+
+.column-text{
+    padding-bottom: 50px;
+    gap:230px;
+   justify-content: center;
+   justify-items: center;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding-top: 100px;
+}
+
+.footerheaders{
+
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.info{
+    line-height: 1.5;
+    font-size: 15px;
+}
